@@ -241,7 +241,7 @@ _Selected & " Performance Trend (vs. LY)"
 ---
 
 ## 👨‍💻 Author
-* **LinkedIn:** [Your LinkedIn Profile](https://www.linkedin.com)
+* **LinkedIn:** (https://www.linkedin.com/in/harsh-sharma-10ha01/)
 * **GitHub:** [@Curious011](https://github.com/Curious011)
 
 *Feel free to star ⭐ this repository if you found it valuable!*
