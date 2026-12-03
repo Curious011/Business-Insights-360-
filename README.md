@@ -18,7 +18,7 @@ An interactive, enterprise-grade **Power BI Business Intelligence & Executive An
 AtliQ Hardware experienced aggressive global expansion across **APAC, EU, North America, and LATAM**. However, as operations scaled, executive leadership faced severe commercial blind spots due to departmental reporting fragmentation:
 1. **Reporting Silos & Excel Scalability Limits:** Finance, Sales, Marketing, and Supply Chain teams operated on separate, static Excel spreadsheets. Generating monthly reports took days, numbers frequently conflicted, and spreadsheets crashed under high data volumes.
 2. **Hidden Losses Behind Explosive Top-Line Growth:** While top-line Net Sales grew **+207.43% YoY** (reaching ₹ 823.85M in FY21), bottom-line profitability collapsed into a **-₹ 54.65M net loss**.
-3. **Supply Chain Bullwhip Effect:** Demand forecast variances created costly supply-demand mismatches: severe stockouts of top-selling PC lines alongside millions of rupees in locked-up capital from overstocked peripheral accessories.
+
 
 ### The Analytical Solution
 This end-to-end Power BI reporting system was engineered to deliver transparent, data-driven visibility across five specialized departments:
